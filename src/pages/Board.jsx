@@ -18,6 +18,7 @@ import { styled } from "@mui/material/styles";
 import tecboardLogo from "../assets/tecboard.svg";
 import bannerImage from "../assets/banner.png";
 import { useState } from "react";
+import { eventSchema } from "../schema";
 
 const eventCategories = [
   {
@@ -136,6 +137,8 @@ export function Board() {
     theme: "",
   });
 
+  const [error, setError] = useState('')
+
   function handleChange(event) {
     const { name, value } = event.target;
     setFormData((prevFormData) => ({ ...prevFormData, [name]: value }));
@@ -143,7 +146,17 @@ export function Board() {
 
   function handleSubmit(event) {
     event.preventDefault();
+
+    const result = eventSchema.safeParse(formData)
+
+    if (result.success) {
+      console.log(result.data);
+    } else {
+      const firstError = result.error.issues[0]
+      setError(firstError.message)
+    }
   }
+
   return (
     <Box sx={{ height: "100vh", backgroundColor: "#06151A" }}>
       {/* Header */}
@@ -209,6 +222,7 @@ export function Board() {
           }}
         >
           <Typography>Preencha para criar um evento:</Typography>
+          <Typography>Erro: {error}</Typography>
           <Stack spacing={2}>
             <FormControl fullWidth>
               <InputLabel
@@ -225,6 +239,7 @@ export function Board() {
                 fullWidth
                 sx={{ height: "36px" }}
                 onChange={handleChange}
+                value={formData.name}
               />
             </FormControl>
 
@@ -243,6 +258,7 @@ export function Board() {
                 fullWidth
                 sx={{ height: "36px" }}
                 onChange={handleChange}
+                value={formData.date}
               />
             </FormControl>
 
@@ -262,6 +278,7 @@ export function Board() {
                 fullWidth
                 sx={{ height: "36px" }}
                 onChange={handleChange}
+                value={formData.theme}
               >
                 <MenuItem value="" disabled>
                   Selecione uma opção
