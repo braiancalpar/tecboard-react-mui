@@ -1,0 +1,68 @@
+{
+  "events": [
+    {
+      "id": "1",
+      "name": "Workshop React",
+      "theme": "Front-end",
+      "date": "20/05/2025",
+      "image": "https://placehold.co/236x282"
+    },
+    {
+      "id": "2",
+      "name": "Conference JS",
+      "theme": "Front-end",
+      "date": "15/06/2025",
+      "image": "https://placehold.co/236x282"
+    },
+    {
+      "id": "3",
+      "name": "Vue.js Masterclass",
+      "theme": "Front-end",
+      "date": "10/07/2025",
+      "image": "https://placehold.co/236x282"
+    },
+    {
+      "id": "4",
+      "name": "Angular Workshop",
+      "theme": "Front-end",
+      "date": "25/07/2025",
+      "image": "https://placehold.co/236x282"
+    },
+    {
+      "id": "81b0",
+      "name": "Alura Start",
+      "date": "2015-12-12T03:00:00.000Z",
+      "theme": "Front-end"
+    },
+    {
+      "id": "83e7",
+      "name": "Alura Start V2",
+      "date": "2026-12-12T03:00:00.000Z",
+      "theme": "Design"
+    },
+    {
+      "id": "12a5",
+      "name": "Alura Start V2",
+      "date": "2026-12-12T03:00:00.000Z",
+      "theme": "Design"
+    },
+    {
+      "id": "eaad",
+      "name": "Alura Start V2",
+      "date": "2026-12-12T03:00:00.000Z",
+      "theme": "Design"
+    },
+    {
+      "id": "04f1",
+      "name": "Alura Start V2",
+      "date": "2026-12-12T03:00:00.000Z",
+      "theme": "Design"
+    },
+    {
+      "id": "358f",
+      "name": "Alura Start V2",
+      "date": "2026-12-12T03:00:00.000Z",
+      "theme": "Design"
+    }
+  ]
+}
